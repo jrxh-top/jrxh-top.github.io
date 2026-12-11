@@ -215,12 +215,13 @@ export interface Project {
 export const projects: Project[] = [
   {
     index: '01',
-    name: '{{PROJECT_1_NAME}}',
-    summary: '{{PROJECT_1_SUMMARY}}',
-    role: '{{PROJECT_1_ROLE}}',
-    result: '{{PROJECT_1_RESULT}}',
-    tags: ['{{PROJECT_1_TAG_1}}', '{{PROJECT_1_TAG_2}}'],
-    url: '{{PROJECT_1_URL}}',
+    name: '拾页 · 本地电子书',
+    summary:
+      '把手机里的 TXT / PDF 电子书导入浏览器，随时接着读；书籍与进度只存在本机 IndexedDB，支持 PWA 离线阅读。',
+    role: '独立开发',
+    result: '已上线，支持 TXT / PDF 阅读与离线使用',
+    tags: ['React', 'TypeScript', 'Vite', 'IndexedDB', 'PWA'],
+    url: 'https://local-ebook.jrxh.top/',
     sparkLevel: 3
   },
   {
